@@ -1,0 +1,171 @@
+{
+  "name": "brazilian-docs-validator",
+  "version": "0.1.0",
+  "description": "Utilities to validate, parse and format Brazilian documents and identifiers.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Matheus Montemurro <montemurro.matheus@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/montemurro19/validation-lib.git"
+  },
+  "homepage": "https://github.com/montemurro19/validation-lib#readme",
+  "bugs": {
+    "url": "https://github.com/montemurro19/validation-lib/issues"
+  },
+  "keywords": [
+    "cpf",
+    "validation",
+    "format",
+    "formatter",
+    "cnpj",
+    "cns",
+    "cartao-sus",
+    "titulo-eleitor",
+    "nis",
+    "pis",
+    "pasep",
+    "nit",
+    "tse",
+    "brazil",
+    "brasil"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./cpf": {
+      "import": {
+        "types": "./dist/cpf.d.ts",
+        "default": "./dist/cpf.js"
+      },
+      "require": {
+        "types": "./dist/cpf.d.cts",
+        "default": "./dist/cpf.cjs"
+      }
+    },
+    "./cnpj": {
+      "import": {
+        "types": "./dist/cnpj.d.ts",
+        "default": "./dist/cnpj.js"
+      },
+      "require": {
+        "types": "./dist/cnpj.d.cts",
+        "default": "./dist/cnpj.cjs"
+      }
+    },
+    "./cns": {
+      "import": {
+        "types": "./dist/cns.d.ts",
+        "default": "./dist/cns.js"
+      },
+      "require": {
+        "types": "./dist/cns.d.cts",
+        "default": "./dist/cns.cjs"
+      }
+    },
+    "./cartao-sus": {
+      "import": {
+        "types": "./dist/cns.d.ts",
+        "default": "./dist/cns.js"
+      },
+      "require": {
+        "types": "./dist/cns.d.cts",
+        "default": "./dist/cns.cjs"
+      }
+    },
+    "./titulo-eleitor": {
+      "import": {
+        "types": "./dist/titulo-eleitor.d.ts",
+        "default": "./dist/titulo-eleitor.js"
+      },
+      "require": {
+        "types": "./dist/titulo-eleitor.d.cts",
+        "default": "./dist/titulo-eleitor.cjs"
+      }
+    },
+    "./nis": {
+      "import": {
+        "types": "./dist/nis.d.ts",
+        "default": "./dist/nis.js"
+      },
+      "require": {
+        "types": "./dist/nis.d.cts",
+        "default": "./dist/nis.cjs"
+      }
+    },
+    "./pis": {
+      "import": {
+        "types": "./dist/nis.d.ts",
+        "default": "./dist/nis.js"
+      },
+      "require": {
+        "types": "./dist/nis.d.cts",
+        "default": "./dist/nis.cjs"
+      }
+    },
+    "./pasep": {
+      "import": {
+        "types": "./dist/nis.d.ts",
+        "default": "./dist/nis.js"
+      },
+      "require": {
+        "types": "./dist/nis.d.cts",
+        "default": "./dist/nis.cjs"
+      }
+    },
+    "./nit": {
+      "import": {
+        "types": "./dist/nis.d.ts",
+        "default": "./dist/nis.js"
+      },
+      "require": {
+        "types": "./dist/nis.d.cts",
+        "default": "./dist/nis.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "documentation",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build && npm run publint",
+    "lint": "eslint .",
+    "prepack": "npm run check",
+    "prepublishOnly": "npm run check",
+    "publint": "publint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "pack:check": "npm pack --dry-run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.9.1",
+    "eslint": "^10.4.1",
+    "publint": "^0.3.21",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.0",
+    "vitest": "^4.1.7"
+  }
+}
