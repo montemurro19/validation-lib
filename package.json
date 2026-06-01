@@ -1,6 +1,6 @@
 {
   "name": "brazilian-docs-validator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Utilities to validate, parse and format Brazilian documents and identifiers.",
   "type": "module",
   "license": "MIT",
